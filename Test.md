@@ -1,7 +1,7 @@
 Welcome to the Virus-Gamemode-Standalone wiki!
-#Test
+# Test
 Okay.
-##Extra test
+## Extra test
 Nice.
-###Even more testing.
+### Even more testing.
 Great.
